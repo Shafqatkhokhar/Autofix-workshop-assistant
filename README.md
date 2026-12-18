@@ -61,6 +61,4 @@ Each note has: `note_id`, `date`, `vehicle` (make, model, year, mileage),
 There are 14 job types (oil change, brakes, battery, timing belt, clutch,
 alignment and more). Prices and hours are realistic ranges, not real quotes.
 
-## Screen recording
 
-(Optional) Link to a short recording of the commands above running: _add link here_
