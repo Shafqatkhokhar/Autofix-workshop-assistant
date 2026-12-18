@@ -1,0 +1,1089 @@
+[
+  {
+    "note_id": "SN-0001",
+    "date": "2026-05-06",
+    "vehicle": {
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2015,
+      "mileage_km": 51579
+    },
+    "job_type": "Wheel alignment",
+    "customer_complaint": "Warning light came on during a long drive.",
+    "parts": [],
+    "labour_hours": 1.0,
+    "labour_rate": 45.0,
+    "total_price": 45.0,
+    "warranty_note": "Alignment guaranteed for 30 days.",
+    "technician": "Tech A"
+  },
+  {
+    "note_id": "SN-0002",
+    "date": "2026-01-14",
+    "vehicle": {
+      "make": "Hyundai",
+      "model": "Elantra",
+      "year": 2014,
+      "mileage_km": 202700
+    },
+    "job_type": "Suspension strut replacement",
+    "customer_complaint": "Car pulled to the left on a straight road.",
+    "parts": [
+      {
+        "part": "Front strut (each)",
+        "qty": 2,
+        "unit_price": 87.49
+      },
+      {
+        "part": "Strut mount kit",
+        "qty": 1,
+        "unit_price": 40.16
+      }
+    ],
+    "labour_hours": 2.0,
+    "labour_rate": 45.0,
+    "total_price": 305.14,
+    "warranty_note": "Parts 12 months. Labour 6 months.",
+    "technician": "Tech B"
+  },
+  {
+    "note_id": "SN-0003",
+    "date": "2026-08-05",
+    "vehicle": {
+      "make": "Nissan",
+      "model": "Micra",
+      "year": 2018,
+      "mileage_km": 87842
+    },
+    "job_type": "Clutch replacement",
+    "customer_complaint": "Vehicle was hard to start in the morning.",
+    "parts": [
+      {
+        "part": "Clutch kit",
+        "qty": 1,
+        "unit_price": 161.43
+      },
+      {
+        "part": "Release bearing",
+        "qty": 1,
+        "unit_price": 53.2
+      }
+    ],
+    "labour_hours": 7.5,
+    "labour_rate": 45.0,
+    "total_price": 552.13,
+    "warranty_note": "Parts 12 months. Labour 6 months. Excludes driver misuse.",
+    "technician": "Tech B"
+  },
+  {
+    "note_id": "SN-0004",
+    "date": "2026-11-06",
+    "vehicle": {
+      "make": "Suzuki",
+      "model": "Swift",
+      "year": 2016,
+      "mileage_km": 26390
+    },
+    "job_type": "Coolant flush",
+    "customer_complaint": "Cabin air was not getting cold.",
+    "parts": [
+      {
+        "part": "Coolant (5L)",
+        "qty": 1,
+        "unit_price": 15.97
+      },
+      {
+        "part": "Thermostat gasket",
+        "qty": 1,
+        "unit_price": 8.24
+      }
+    ],
+    "labour_hours": 1.0,
+    "labour_rate": 45.0,
+    "total_price": 69.21,
+    "warranty_note": "Fluids not covered; parts 3 months.",
+    "technician": "Tech A"
+  },
+  {
+    "note_id": "SN-0005",
+    "date": "2026-04-09",
+    "vehicle": {
+      "make": "Toyota",
+      "model": "Hilux",
+      "year": 2010,
+      "mileage_km": 27012
+    },
+    "job_type": "Timing belt replacement",
+    "customer_complaint": "Routine service due by mileage.",
+    "parts": [
+      {
+        "part": "Timing belt kit",
+        "qty": 1,
+        "unit_price": 171.72
+      },
+      {
+        "part": "Water pump",
+        "qty": 1,
+        "unit_price": 102.55
+      },
+      {
+        "part": "Coolant (5L)",
+        "qty": 1,
+        "unit_price": 18.62
+      }
+    ],
+    "labour_hours": 3.5,
+    "labour_rate": 45.0,
+    "total_price": 450.39,
+    "warranty_note": "Parts and labour 12 months or 20,000 km.",
+    "technician": "Tech C"
+  },
+  {
+    "note_id": "SN-0006",
+    "date": "2026-03-25",
+    "vehicle": {
+      "make": "Honda",
+      "model": "Civic",
+      "year": 2019,
+      "mileage_km": 108132
+    },
+    "job_type": "Front brake pad replacement",
+    "customer_complaint": "Routine service due by mileage.",
+    "parts": [
+      {
+        "part": "Front brake pads (set)",
+        "qty": 1,
+        "unit_price": 55.4
+      },
+      {
+        "part": "Brake cleaner",
+        "qty": 1,
+        "unit_price": 8.34
+      }
+    ],
+    "labour_hours": 1.5,
+    "labour_rate": 45.0,
+    "total_price": 131.24,
+    "warranty_note": "Pads 12 months or 12,000 km. Labour 3 months.",
+    "technician": "Tech C"
+  },
+  {
+    "note_id": "SN-0007",
+    "date": "2026-08-25",
+    "vehicle": {
+      "make": "Toyota",
+      "model": "Hilux",
+      "year": 2020,
+      "mileage_km": 85765
+    },
+    "job_type": "Alternator replacement",
+    "customer_complaint": "Routine service due by mileage.",
+    "parts": [
+      {
+        "part": "Alternator",
+        "qty": 1,
+        "unit_price": 216.15
+      },
+      {
+        "part": "Serpentine belt",
+        "qty": 1,
+        "unit_price": 19.9
+      }
+    ],
+    "labour_hours": 2.5,
+    "labour_rate": 45.0,
+    "total_price": 348.55,
+    "warranty_note": "Alternator 12 months. Labour 6 months.",
+    "technician": "Tech C"
+  },
+  {
+    "note_id": "SN-0008",
+    "date": "2026-06-11",
+    "vehicle": {
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2020,
+      "mileage_km": 85186
+    },
+    "job_type": "General diagnostic check",
+    "customer_complaint": "Warning light came on during a long drive.",
+    "parts": [],
+    "labour_hours": 1.5,
+    "labour_rate": 45.0,
+    "total_price": 67.5,
+    "warranty_note": "No warranty; diagnostic fee is credited if repair is booked.",
+    "technician": "Tech B"
+  },
+  {
+    "note_id": "SN-0009",
+    "date": "2026-08-23",
+    "vehicle": {
+      "make": "Suzuki",
+      "model": "Swift",
+      "year": 2012,
+      "mileage_km": 84436
+    },
+    "job_type": "Suspension strut replacement",
+    "customer_complaint": "Vehicle was hard to start in the morning.",
+    "parts": [
+      {
+        "part": "Front strut (each)",
+        "qty": 2,
+        "unit_price": 101.65
+      },
+      {
+        "part": "Strut mount kit",
+        "qty": 1,
+        "unit_price": 52.44
+      }
+    ],
+    "labour_hours": 3.5,
+    "labour_rate": 45.0,
+    "total_price": 413.24,
+    "warranty_note": "Parts 12 months. Labour 6 months.",
+    "technician": "Tech B"
+  },
+  {
+    "note_id": "SN-0010",
+    "date": "2026-07-24",
+    "vehicle": {
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2019,
+      "mileage_km": 72493
+    },
+    "job_type": "Alternator replacement",
+    "customer_complaint": "Vehicle was hard to start in the morning.",
+    "parts": [
+      {
+        "part": "Alternator",
+        "qty": 1,
+        "unit_price": 225.23
+      },
+      {
+        "part": "Serpentine belt",
+        "qty": 1,
+        "unit_price": 32.96
+      }
+    ],
+    "labour_hours": 2.0,
+    "labour_rate": 45.0,
+    "total_price": 348.19,
+    "warranty_note": "Alternator 12 months. Labour 6 months.",
+    "technician": "Tech D"
+  },
+  {
+    "note_id": "SN-0011",
+    "date": "2026-11-02",
+    "vehicle": {
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2010,
+      "mileage_km": 115864
+    },
+    "job_type": "Front brake pad replacement",
+    "customer_complaint": "Car pulled to the left on a straight road.",
+    "parts": [
+      {
+        "part": "Front brake pads (set)",
+        "qty": 1,
+        "unit_price": 42.2
+      },
+      {
+        "part": "Brake cleaner",
+        "qty": 1,
+        "unit_price": 7.72
+      }
+    ],
+    "labour_hours": 1.0,
+    "labour_rate": 45.0,
+    "total_price": 94.92,
+    "warranty_note": "Pads 12 months or 12,000 km. Labour 3 months.",
+    "technician": "Tech D"
+  },
+  {
+    "note_id": "SN-0012",
+    "date": "2026-10-02",
+    "vehicle": {
+      "make": "Suzuki",
+      "model": "Vitara",
+      "year": 2016,
+      "mileage_km": 216483
+    },
+    "job_type": "Tyre replacement and balancing",
+    "customer_complaint": "Engine ran rough at idle.",
+    "parts": [
+      {
+        "part": "Tyre (each)",
+        "qty": 2,
+        "unit_price": 55.86
+      },
+      {
+        "part": "Valve stem",
+        "qty": 1,
+        "unit_price": 4.16
+      }
+    ],
+    "labour_hours": 1.5,
+    "labour_rate": 45.0,
+    "total_price": 183.38,
+    "warranty_note": "Tyre manufacturer warranty applies; fitting 30 days.",
+    "technician": "Tech A"
+  },
+  {
+    "note_id": "SN-0013",
+    "date": "2026-05-15",
+    "vehicle": {
+      "make": "Hyundai",
+      "model": "Elantra",
+      "year": 2024,
+      "mileage_km": 214743
+    },
+    "job_type": "Spark plug replacement",
+    "customer_complaint": "Vehicle was hard to start in the morning.",
+    "parts": [
+      {
+        "part": "Spark plugs (set of 4)",
+        "qty": 1,
+        "unit_price": 53.38
+      },
+      {
+        "part": "Ignition coil",
+        "qty": 1,
+        "unit_price": 65.03
+      }
+    ],
+    "labour_hours": 1.5,
+    "labour_rate": 45.0,
+    "total_price": 185.91,
+    "warranty_note": "Parts 12 months. Labour 3 months.",
+    "technician": "Tech A"
+  },
+  {
+    "note_id": "SN-0014",
+    "date": "2026-04-12",
+    "vehicle": {
+      "make": "Suzuki",
+      "model": "Vitara",
+      "year": 2012,
+      "mileage_km": 113019
+    },
+    "job_type": "General diagnostic check",
+    "customer_complaint": "Vehicle was hard to start in the morning.",
+    "parts": [],
+    "labour_hours": 1.0,
+    "labour_rate": 45.0,
+    "total_price": 45.0,
+    "warranty_note": "No warranty; diagnostic fee is credited if repair is booked.",
+    "technician": "Tech A"
+  },
+  {
+    "note_id": "SN-0015",
+    "date": "2026-06-07",
+    "vehicle": {
+      "make": "Suzuki",
+      "model": "Alto",
+      "year": 2015,
+      "mileage_km": 30184
+    },
+    "job_type": "Suspension strut replacement",
+    "customer_complaint": "Routine service due by mileage.",
+    "parts": [
+      {
+        "part": "Front strut (each)",
+        "qty": 2,
+        "unit_price": 144.33
+      },
+      {
+        "part": "Strut mount kit",
+        "qty": 1,
+        "unit_price": 51.36
+      }
+    ],
+    "labour_hours": 2.0,
+    "labour_rate": 45.0,
+    "total_price": 430.02,
+    "warranty_note": "Parts 12 months. Labour 6 months.",
+    "technician": "Tech A"
+  },
+  {
+    "note_id": "SN-0016",
+    "date": "2026-12-04",
+    "vehicle": {
+      "make": "Hyundai",
+      "model": "Elantra",
+      "year": 2023,
+      "mileage_km": 159127
+    },
+    "job_type": "Front brake pad replacement",
+    "customer_complaint": "Vehicle was hard to start in the morning.",
+    "parts": [
+      {
+        "part": "Front brake pads (set)",
+        "qty": 1,
+        "unit_price": 58.97
+      },
+      {
+        "part": "Brake cleaner",
+        "qty": 1,
+        "unit_price": 5.5
+      }
+    ],
+    "labour_hours": 2.0,
+    "labour_rate": 45.0,
+    "total_price": 154.47,
+    "warranty_note": "Pads 12 months or 12,000 km. Labour 3 months.",
+    "technician": "Tech C"
+  },
+  {
+    "note_id": "SN-0017",
+    "date": "2026-04-13",
+    "vehicle": {
+      "make": "Nissan",
+      "model": "Micra",
+      "year": 2017,
+      "mileage_km": 119593
+    },
+    "job_type": "Tyre replacement and balancing",
+    "customer_complaint": "Engine ran rough at idle.",
+    "parts": [
+      {
+        "part": "Tyre (each)",
+        "qty": 2,
+        "unit_price": 124.67
+      },
+      {
+        "part": "Valve stem",
+        "qty": 1,
+        "unit_price": 4.27
+      }
+    ],
+    "labour_hours": 1.5,
+    "labour_rate": 45.0,
+    "total_price": 321.11,
+    "warranty_note": "Tyre manufacturer warranty applies; fitting 30 days.",
+    "technician": "Tech D"
+  },
+  {
+    "note_id": "SN-0018",
+    "date": "2026-10-11",
+    "vehicle": {
+      "make": "Hyundai",
+      "model": "Elantra",
+      "year": 2015,
+      "mileage_km": 169256
+    },
+    "job_type": "Tyre replacement and balancing",
+    "customer_complaint": "Routine service due by mileage.",
+    "parts": [
+      {
+        "part": "Tyre (each)",
+        "qty": 2,
+        "unit_price": 59.8
+      },
+      {
+        "part": "Valve stem",
+        "qty": 1,
+        "unit_price": 2.06
+      }
+    ],
+    "labour_hours": 1.0,
+    "labour_rate": 45.0,
+    "total_price": 166.66,
+    "warranty_note": "Tyre manufacturer warranty applies; fitting 30 days.",
+    "technician": "Tech A"
+  },
+  {
+    "note_id": "SN-0019",
+    "date": "2026-09-21",
+    "vehicle": {
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2015,
+      "mileage_km": 88001
+    },
+    "job_type": "Front brake pad replacement",
+    "customer_complaint": "Cabin air was not getting cold.",
+    "parts": [
+      {
+        "part": "Front brake pads (set)",
+        "qty": 1,
+        "unit_price": 36.41
+      },
+      {
+        "part": "Brake cleaner",
+        "qty": 1,
+        "unit_price": 6.32
+      }
+    ],
+    "labour_hours": 1.0,
+    "labour_rate": 45.0,
+    "total_price": 87.73,
+    "warranty_note": "Pads 12 months or 12,000 km. Labour 3 months.",
+    "technician": "Tech B"
+  },
+  {
+    "note_id": "SN-0020",
+    "date": "2026-08-31",
+    "vehicle": {
+      "make": "Honda",
+      "model": "Jazz",
+      "year": 2021,
+      "mileage_km": 64914
+    },
+    "job_type": "Tyre replacement and balancing",
+    "customer_complaint": "Warning light came on during a long drive.",
+    "parts": [
+      {
+        "part": "Tyre (each)",
+        "qty": 2,
+        "unit_price": 97.83
+      },
+      {
+        "part": "Valve stem",
+        "qty": 1,
+        "unit_price": 3.42
+      }
+    ],
+    "labour_hours": 1.5,
+    "labour_rate": 45.0,
+    "total_price": 266.58,
+    "warranty_note": "Tyre manufacturer warranty applies; fitting 30 days.",
+    "technician": "Tech A"
+  },
+  {
+    "note_id": "SN-0021",
+    "date": "2026-08-28",
+    "vehicle": {
+      "make": "Hyundai",
+      "model": "Tucson",
+      "year": 2009,
+      "mileage_km": 191518
+    },
+    "job_type": "Wheel alignment",
+    "customer_complaint": "Warning light came on during a long drive.",
+    "parts": [],
+    "labour_hours": 1.0,
+    "labour_rate": 45.0,
+    "total_price": 45.0,
+    "warranty_note": "Alignment guaranteed for 30 days.",
+    "technician": "Tech A"
+  },
+  {
+    "note_id": "SN-0022",
+    "date": "2026-05-23",
+    "vehicle": {
+      "make": "Suzuki",
+      "model": "Swift",
+      "year": 2022,
+      "mileage_km": 80485
+    },
+    "job_type": "Timing belt replacement",
+    "customer_complaint": "Warning light came on during a long drive.",
+    "parts": [
+      {
+        "part": "Timing belt kit",
+        "qty": 1,
+        "unit_price": 114.73
+      },
+      {
+        "part": "Water pump",
+        "qty": 1,
+        "unit_price": 74.16
+      },
+      {
+        "part": "Coolant (5L)",
+        "qty": 1,
+        "unit_price": 19.22
+      }
+    ],
+    "labour_hours": 3.5,
+    "labour_rate": 45.0,
+    "total_price": 365.61,
+    "warranty_note": "Parts and labour 12 months or 20,000 km.",
+    "technician": "Tech D"
+  },
+  {
+    "note_id": "SN-0023",
+    "date": "2026-02-17",
+    "vehicle": {
+      "make": "Nissan",
+      "model": "Sunny",
+      "year": 2015,
+      "mileage_km": 58597
+    },
+    "job_type": "Coolant flush",
+    "customer_complaint": "Car pulled to the left on a straight road.",
+    "parts": [
+      {
+        "part": "Coolant (5L)",
+        "qty": 1,
+        "unit_price": 24.99
+      },
+      {
+        "part": "Thermostat gasket",
+        "qty": 1,
+        "unit_price": 8.18
+      }
+    ],
+    "labour_hours": 1.0,
+    "labour_rate": 45.0,
+    "total_price": 78.17,
+    "warranty_note": "Fluids not covered; parts 3 months.",
+    "technician": "Tech D"
+  },
+  {
+    "note_id": "SN-0024",
+    "date": "2026-07-19",
+    "vehicle": {
+      "make": "Honda",
+      "model": "City",
+      "year": 2016,
+      "mileage_km": 134277
+    },
+    "job_type": "Clutch replacement",
+    "customer_complaint": "Customer noticed a slight vibration at highway speed.",
+    "parts": [
+      {
+        "part": "Clutch kit",
+        "qty": 1,
+        "unit_price": 196.22
+      },
+      {
+        "part": "Release bearing",
+        "qty": 1,
+        "unit_price": 25.08
+      }
+    ],
+    "labour_hours": 7.5,
+    "labour_rate": 45.0,
+    "total_price": 558.8,
+    "warranty_note": "Parts 12 months. Labour 6 months. Excludes driver misuse.",
+    "technician": "Tech D"
+  },
+  {
+    "note_id": "SN-0025",
+    "date": "2026-01-30",
+    "vehicle": {
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2009,
+      "mileage_km": 211077
+    },
+    "job_type": "Alternator replacement",
+    "customer_complaint": "Engine ran rough at idle.",
+    "parts": [
+      {
+        "part": "Alternator",
+        "qty": 1,
+        "unit_price": 147.86
+      },
+      {
+        "part": "Serpentine belt",
+        "qty": 1,
+        "unit_price": 20.93
+      }
+    ],
+    "labour_hours": 2.5,
+    "labour_rate": 45.0,
+    "total_price": 281.29,
+    "warranty_note": "Alternator 12 months. Labour 6 months.",
+    "technician": "Tech A"
+  },
+  {
+    "note_id": "SN-0026",
+    "date": "2026-09-18",
+    "vehicle": {
+      "make": "Nissan",
+      "model": "Micra",
+      "year": 2010,
+      "mileage_km": 63712
+    },
+    "job_type": "Oil and filter change",
+    "customer_complaint": "Warning light came on during a long drive.",
+    "parts": [
+      {
+        "part": "Engine oil 5W-30 (4L)",
+        "qty": 1,
+        "unit_price": 42.5
+      },
+      {
+        "part": "Oil filter",
+        "qty": 1,
+        "unit_price": 7.26
+      }
+    ],
+    "labour_hours": 1.0,
+    "labour_rate": 45.0,
+    "total_price": 94.76,
+    "warranty_note": "Parts 6 months; no warranty on fluid top-ups.",
+    "technician": "Tech A"
+  },
+  {
+    "note_id": "SN-0027",
+    "date": "2026-10-19",
+    "vehicle": {
+      "make": "Honda",
+      "model": "City",
+      "year": 2015,
+      "mileage_km": 166760
+    },
+    "job_type": "Wheel alignment",
+    "customer_complaint": "Customer reported a squealing noise when braking.",
+    "parts": [],
+    "labour_hours": 1.0,
+    "labour_rate": 45.0,
+    "total_price": 45.0,
+    "warranty_note": "Alignment guaranteed for 30 days.",
+    "technician": "Tech A"
+  },
+  {
+    "note_id": "SN-0028",
+    "date": "2026-05-03",
+    "vehicle": {
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2016,
+      "mileage_km": 118752
+    },
+    "job_type": "Timing belt replacement",
+    "customer_complaint": "Vehicle was hard to start in the morning.",
+    "parts": [
+      {
+        "part": "Timing belt kit",
+        "qty": 1,
+        "unit_price": 211.51
+      },
+      {
+        "part": "Water pump",
+        "qty": 1,
+        "unit_price": 58.28
+      },
+      {
+        "part": "Coolant (5L)",
+        "qty": 1,
+        "unit_price": 22.16
+      }
+    ],
+    "labour_hours": 4.5,
+    "labour_rate": 45.0,
+    "total_price": 494.45,
+    "warranty_note": "Parts and labour 12 months or 20,000 km.",
+    "technician": "Tech C"
+  },
+  {
+    "note_id": "SN-0029",
+    "date": "2026-02-21",
+    "vehicle": {
+      "make": "Suzuki",
+      "model": "Swift",
+      "year": 2010,
+      "mileage_km": 155937
+    },
+    "job_type": "Clutch replacement",
+    "customer_complaint": "Routine service due by mileage.",
+    "parts": [
+      {
+        "part": "Clutch kit",
+        "qty": 1,
+        "unit_price": 296.66
+      },
+      {
+        "part": "Release bearing",
+        "qty": 1,
+        "unit_price": 44.7
+      }
+    ],
+    "labour_hours": 5.0,
+    "labour_rate": 45.0,
+    "total_price": 566.36,
+    "warranty_note": "Parts 12 months. Labour 6 months. Excludes driver misuse.",
+    "technician": "Tech C"
+  },
+  {
+    "note_id": "SN-0030",
+    "date": "2026-10-06",
+    "vehicle": {
+      "make": "Suzuki",
+      "model": "Swift",
+      "year": 2017,
+      "mileage_km": 175347
+    },
+    "job_type": "Brake disc and pad replacement",
+    "customer_complaint": "Customer reported a squealing noise when braking.",
+    "parts": [
+      {
+        "part": "Brake discs (pair)",
+        "qty": 2,
+        "unit_price": 103.26
+      },
+      {
+        "part": "Brake pads (set)",
+        "qty": 1,
+        "unit_price": 42.1
+      }
+    ],
+    "labour_hours": 3.0,
+    "labour_rate": 45.0,
+    "total_price": 383.62,
+    "warranty_note": "Parts 12 months. Labour 6 months.",
+    "technician": "Tech C"
+  },
+  {
+    "note_id": "SN-0031",
+    "date": "2026-02-24",
+    "vehicle": {
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2012,
+      "mileage_km": 86394
+    },
+    "job_type": "Wheel alignment",
+    "customer_complaint": "Customer noticed a slight vibration at highway speed.",
+    "parts": [],
+    "labour_hours": 1.0,
+    "labour_rate": 45.0,
+    "total_price": 45.0,
+    "warranty_note": "Alignment guaranteed for 30 days.",
+    "technician": "Tech B"
+  },
+  {
+    "note_id": "SN-0032",
+    "date": "2026-05-09",
+    "vehicle": {
+      "make": "Suzuki",
+      "model": "Swift",
+      "year": 2009,
+      "mileage_km": 39195
+    },
+    "job_type": "Alternator replacement",
+    "customer_complaint": "Car pulled to the left on a straight road.",
+    "parts": [
+      {
+        "part": "Alternator",
+        "qty": 1,
+        "unit_price": 273.52
+      },
+      {
+        "part": "Serpentine belt",
+        "qty": 1,
+        "unit_price": 25.11
+      }
+    ],
+    "labour_hours": 2.5,
+    "labour_rate": 45.0,
+    "total_price": 411.13,
+    "warranty_note": "Alternator 12 months. Labour 6 months.",
+    "technician": "Tech C"
+  },
+  {
+    "note_id": "SN-0033",
+    "date": "2026-08-15",
+    "vehicle": {
+      "make": "Toyota",
+      "model": "Yaris",
+      "year": 2021,
+      "mileage_km": 162038
+    },
+    "job_type": "Oil and filter change",
+    "customer_complaint": "Customer reported a squealing noise when braking.",
+    "parts": [
+      {
+        "part": "Engine oil 5W-30 (4L)",
+        "qty": 1,
+        "unit_price": 38.83
+      },
+      {
+        "part": "Oil filter",
+        "qty": 1,
+        "unit_price": 8.1
+      }
+    ],
+    "labour_hours": 1.0,
+    "labour_rate": 45.0,
+    "total_price": 91.93,
+    "warranty_note": "Parts 6 months; no warranty on fluid top-ups.",
+    "technician": "Tech A"
+  },
+  {
+    "note_id": "SN-0034",
+    "date": "2026-08-09",
+    "vehicle": {
+      "make": "Honda",
+      "model": "Jazz",
+      "year": 2012,
+      "mileage_km": 25965
+    },
+    "job_type": "Front brake pad replacement",
+    "customer_complaint": "Customer noticed a slight vibration at highway speed.",
+    "parts": [
+      {
+        "part": "Front brake pads (set)",
+        "qty": 1,
+        "unit_price": 51.61
+      },
+      {
+        "part": "Brake cleaner",
+        "qty": 1,
+        "unit_price": 7.21
+      }
+    ],
+    "labour_hours": 1.0,
+    "labour_rate": 45.0,
+    "total_price": 103.82,
+    "warranty_note": "Pads 12 months or 12,000 km. Labour 3 months.",
+    "technician": "Tech C"
+  },
+  {
+    "note_id": "SN-0035",
+    "date": "2026-10-14",
+    "vehicle": {
+      "make": "Toyota",
+      "model": "Yaris",
+      "year": 2021,
+      "mileage_km": 177702
+    },
+    "job_type": "Coolant flush",
+    "customer_complaint": "Vehicle was hard to start in the morning.",
+    "parts": [
+      {
+        "part": "Coolant (5L)",
+        "qty": 1,
+        "unit_price": 17.5
+      },
+      {
+        "part": "Thermostat gasket",
+        "qty": 1,
+        "unit_price": 4.51
+      }
+    ],
+    "labour_hours": 1.0,
+    "labour_rate": 45.0,
+    "total_price": 67.01,
+    "warranty_note": "Fluids not covered; parts 3 months.",
+    "technician": "Tech B"
+  },
+  {
+    "note_id": "SN-0036",
+    "date": "2026-01-13",
+    "vehicle": {
+      "make": "Honda",
+      "model": "Civic",
+      "year": 2013,
+      "mileage_km": 208085
+    },
+    "job_type": "General diagnostic check",
+    "customer_complaint": "Engine ran rough at idle.",
+    "parts": [],
+    "labour_hours": 1.5,
+    "labour_rate": 45.0,
+    "total_price": 67.5,
+    "warranty_note": "No warranty; diagnostic fee is credited if repair is booked.",
+    "technician": "Tech D"
+  },
+  {
+    "note_id": "SN-0037",
+    "date": "2026-01-20",
+    "vehicle": {
+      "make": "Honda",
+      "model": "City",
+      "year": 2023,
+      "mileage_km": 73309
+    },
+    "job_type": "Coolant flush",
+    "customer_complaint": "Routine service due by mileage.",
+    "parts": [
+      {
+        "part": "Coolant (5L)",
+        "qty": 1,
+        "unit_price": 22.01
+      },
+      {
+        "part": "Thermostat gasket",
+        "qty": 1,
+        "unit_price": 5.91
+      }
+    ],
+    "labour_hours": 1.0,
+    "labour_rate": 45.0,
+    "total_price": 72.92,
+    "warranty_note": "Fluids not covered; parts 3 months.",
+    "technician": "Tech D"
+  },
+  {
+    "note_id": "SN-0038",
+    "date": "2026-05-23",
+    "vehicle": {
+      "make": "Suzuki",
+      "model": "Swift",
+      "year": 2010,
+      "mileage_km": 217722
+    },
+    "job_type": "Air conditioning regas",
+    "customer_complaint": "Customer noticed a slight vibration at highway speed.",
+    "parts": [
+      {
+        "part": "R134a refrigerant",
+        "qty": 1,
+        "unit_price": 38.2
+      },
+      {
+        "part": "AC leak dye",
+        "qty": 1,
+        "unit_price": 9.59
+      }
+    ],
+    "labour_hours": 1.0,
+    "labour_rate": 45.0,
+    "total_price": 92.79,
+    "warranty_note": "No warranty if leak is found later in a component not replaced.",
+    "technician": "Tech C"
+  },
+  {
+    "note_id": "SN-0039",
+    "date": "2026-10-02",
+    "vehicle": {
+      "make": "Nissan",
+      "model": "Micra",
+      "year": 2018,
+      "mileage_km": 22235
+    },
+    "job_type": "Wheel alignment",
+    "customer_complaint": "Warning light came on during a long drive.",
+    "parts": [],
+    "labour_hours": 1.0,
+    "labour_rate": 45.0,
+    "total_price": 45.0,
+    "warranty_note": "Alignment guaranteed for 30 days.",
+    "technician": "Tech C"
+  },
+  {
+    "note_id": "SN-0040",
+    "date": "2026-06-10",
+    "vehicle": {
+      "make": "Nissan",
+      "model": "Micra",
+      "year": 2021,
+      "mileage_km": 173914
+    },
+    "job_type": "Brake disc and pad replacement",
+    "customer_complaint": "Warning light came on during a long drive.",
+    "parts": [
+      {
+        "part": "Brake discs (pair)",
+        "qty": 2,
+        "unit_price": 123.69
+      },
+      {
+        "part": "Brake pads (set)",
+        "qty": 1,
+        "unit_price": 50.56
+      }
+    ],
+    "labour_hours": 1.5,
+    "labour_rate": 45.0,
+    "total_price": 365.44,
+    "warranty_note": "Parts 12 months. Labour 6 months.",
+    "technician": "Tech D"
+  }
+]
